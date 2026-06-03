@@ -1,0 +1,5 @@
+{
+  "name": "CareerCompass AI",
+  "description": "An AI-powered career guidance platform for students featuring interactive assessments, personalized roadmaps, and a career assistant.",
+  "requestFramePermissions": ["microphone"]
+}
